@@ -1,0 +1,6 @@
+{
+  "name": "ZOBIFY",
+  "description": "Personal offline Android music player with MediaStore library scanning, background playback, custom playlists, album art extraction, and Sound Lab equalizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

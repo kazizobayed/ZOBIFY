@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">ZOBIFY</string>
+    <string name="brand_tagline">YOUR MUSIC. YOUR RULES.</string>
+    <string name="brand_subtitle">Your personal music space. Stored and played on this device.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_songs">My Songs</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_sound_lab">Sound Lab</string>
+    <string name="action_rescan">Scan Library</string>
+    <string name="action_pick_audio">Pick Audio</string>
+    <string name="action_shuffle_all">Shuffle All</string>
+    <string name="action_play_all">Play All</string>
+    <string name="action_grant_permission">Allow Music Access</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="permission_needed_title">Unlock Your Local Library</string>
+    <string name="permission_needed_body">Allow audio access so ZOBIFY can scan your songs, albums, and embedded artwork stored on this device.</string>
+    <string name="nothing_playing">Nothing playing</string>
+    <string name="choose_song_hint">Choose a song from your library</string>
+    <string name="empty_library_title">No songs found yet</string>
+    <string name="empty_library_body">Add MP3, FLAC, WAV, or M4A audio files to your device, tap Scan Library, or pick a file directly.</string>
+    <string name="empty_search_title">No matching tracks</string>
+    <string name="empty_search_body">Try another title, artist, or album keyword.</string>
+    <string name="empty_favorites_title">No favorites yet</string>
+    <string name="empty_favorites_body">Tap the heart icon on any song to keep it close in your Favorites collection.</string>
+    <string name="empty_playlists_title">Create your first playlist</string>
+    <string name="empty_playlists_body">Curate custom mixes, gym sets, or late-night sessions saved locally on your device.</string>
+    <string name="playback_channel_name">ZOBIFY Playback</string>
+    <string name="playback_channel_desc">Background music playback and lock-screen media controls</string>
+</resources>
